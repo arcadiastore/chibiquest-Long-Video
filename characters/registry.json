@@ -64,13 +64,13 @@
       "id": "CQ-CHAR-NAMI",
       "slug": "nami",
       "name": "Nami",
-      "identity_version": "0.5-candidate",
+      "identity_version": "0.6-candidate",
       "status": "candidate-awaiting-owner-approval",
       "canonical_dir": "characters/nami/references/canonical",
       "reference_sheet": null,
       "sha256": null,
-      "candidate_reference_sheet": "characters/nami/references/candidates/reference-sheet-v0.5-gemini-3view.jpg",
-      "candidate_sha256": "84c348151d48b232de2269114e4eb3f00ab61106dfef28efe57b7814cff56942",
+      "candidate_reference_sheet": "characters/nami/references/candidates/reference-sheet-v0.6-gemini-3view.jpg",
+      "candidate_sha256": "a911a9a12cfe7558e25ffe989f523a5501a596a65c831e515546f3d9e1e103ce",
       "body_direction": "Very voluptuous extreme-hourglass figure: very large full breasts, very narrow waist, very wide hips, very large round prominent buttocks; tastefully clothed",
       "candidate_history": [
         {
@@ -86,6 +86,13 @@
           "sha256": "84c348151d48b232de2269114e4eb3f00ab61106dfef28efe57b7814cff56942",
           "source": "Google Gemini",
           "notes": "Duplicate tattoo fragments removed; exactly one pinwheel-and-tangerine tattoo on left shoulder/upper arm."
+        },
+        {
+          "version": "0.5",
+          "path": "characters/nami/references/candidates/reference-sheet-v0.6-gemini-3view.jpg",
+          "sha256": "a911a9a12cfe7558e25ffe989f523a5501a596a65c831e515546f3d9e1e103ce",
+          "source": "Google Gemini",
+          "notes": "Waist made slimmer and more concave using Robin proportions as reference; exactly one tattoo retained. Gemini refused a further more-extreme waist edit."
         }
       ]
     },
