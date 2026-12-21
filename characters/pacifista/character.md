@@ -21,3 +21,5 @@ human-sized body, expressive face, changing eye design.
 ## Approval
 
 Do not use this character in a close-up until the reference sheet and face crops are approved and hashes are recorded in `characters/registry.json`. Once approved, never edit canonical files in place; create a new identity version for an intentional face change.
+
+- Candidate v0.2: `references/candidates/reference-sheet-v0.2-european-3view.webp` (SHA-256 `1bbb59adece5c532383e316e46f984fbe822a0d9cee932e28c86c50c167894eb`), awaiting owner approval.

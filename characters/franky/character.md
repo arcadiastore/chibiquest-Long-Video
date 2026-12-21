@@ -21,3 +21,5 @@ normal human proportions, different hair, missing mechanical traits.
 ## Approval
 
 Do not use this character in a close-up until the reference sheet and face crops are approved and hashes are recorded in `characters/registry.json`. Once approved, never edit canonical files in place; create a new identity version for an intentional face change.
+
+- Candidate v0.2: `references/candidates/reference-sheet-v0.2-european-3view.webp` (SHA-256 `ba48948946e35babd3bb13bec966952608047ee2ff38a4c799877b5e4535a6a1`), awaiting owner approval.

@@ -21,3 +21,5 @@ flesh face, missing afro, changed skull proportions.
 ## Approval
 
 Do not use this character in a close-up until the reference sheet and face crops are approved and hashes are recorded in `characters/registry.json`. Once approved, never edit canonical files in place; create a new identity version for an intentional face change.
+
+- Candidate v0.2: `references/candidates/reference-sheet-v0.2-european-3view.webp` (SHA-256 `69e37d11078299f03001028ec4fe3faeec72661957e2fc074c38d1fecb89b53a`), awaiting owner approval.

@@ -124,41 +124,81 @@
       "id": "CQ-CHAR-FRANKY",
       "slug": "franky",
       "name": "Franky",
-      "identity_version": "v1.0-candidate",
-      "status": "not-created",
+      "identity_version": "0.2-candidate",
+      "status": "candidate-awaiting-owner-approval",
       "canonical_dir": "characters/franky/references/canonical",
       "reference_sheet": null,
-      "sha256": null
+      "sha256": null,
+      "candidate_reference_sheet": "characters/franky/references/candidates/reference-sheet-v0.2-european-3view.webp",
+      "candidate_sha256": "ba48948946e35babd3bb13bec966952608047ee2ff38a4c799877b5e4535a6a1",
+      "candidate_history": [
+        {
+          "version": "0.2",
+          "path": "characters/franky/references/candidates/reference-sheet-v0.2-european-3view.webp",
+          "sha256": "ba48948946e35babd3bb13bec966952608047ee2ff38a4c799877b5e4535a6a1",
+          "notes": "European three-view face/body reference sheet; awaiting owner approval."
+        }
+      ]
     },
     {
       "id": "CQ-CHAR-BROOK",
       "slug": "brook",
       "name": "Brook",
-      "identity_version": "v1.0-candidate",
-      "status": "not-created",
+      "identity_version": "0.2-candidate",
+      "status": "candidate-awaiting-owner-approval",
       "canonical_dir": "characters/brook/references/canonical",
       "reference_sheet": null,
-      "sha256": null
+      "sha256": null,
+      "candidate_reference_sheet": "characters/brook/references/candidates/reference-sheet-v0.2-european-3view.webp",
+      "candidate_sha256": "69e37d11078299f03001028ec4fe3faeec72661957e2fc074c38d1fecb89b53a",
+      "candidate_history": [
+        {
+          "version": "0.2",
+          "path": "characters/brook/references/candidates/reference-sheet-v0.2-european-3view.webp",
+          "sha256": "69e37d11078299f03001028ec4fe3faeec72661957e2fc074c38d1fecb89b53a",
+          "notes": "European three-view face/body reference sheet; awaiting owner approval."
+        }
+      ]
     },
     {
       "id": "CQ-CHAR-KUMA",
       "slug": "kuma",
       "name": "Bartholomew Kuma",
-      "identity_version": "v1.0-candidate",
-      "status": "not-created",
+      "identity_version": "0.2-candidate",
+      "status": "candidate-awaiting-owner-approval",
       "canonical_dir": "characters/kuma/references/canonical",
       "reference_sheet": null,
-      "sha256": null
+      "sha256": null,
+      "candidate_reference_sheet": "characters/kuma/references/candidates/reference-sheet-v0.2-european-3view.webp",
+      "candidate_sha256": "35d3ae85de3f1b4f3afd1e60ea0c78db9653e3465d6c7bc7d0bcecfa894a16d2",
+      "candidate_history": [
+        {
+          "version": "0.2",
+          "path": "characters/kuma/references/candidates/reference-sheet-v0.2-european-3view.webp",
+          "sha256": "35d3ae85de3f1b4f3afd1e60ea0c78db9653e3465d6c7bc7d0bcecfa894a16d2",
+          "notes": "European three-view face/body reference sheet; awaiting owner approval."
+        }
+      ]
     },
     {
       "id": "CQ-CHAR-PACIFISTA",
       "slug": "pacifista",
       "name": "Pacifista",
-      "identity_version": "v1.0-candidate",
-      "status": "not-created",
+      "identity_version": "0.2-candidate",
+      "status": "candidate-awaiting-owner-approval",
       "canonical_dir": "characters/pacifista/references/canonical",
       "reference_sheet": null,
-      "sha256": null
+      "sha256": null,
+      "candidate_reference_sheet": "characters/pacifista/references/candidates/reference-sheet-v0.2-european-3view.webp",
+      "candidate_sha256": "1bbb59adece5c532383e316e46f984fbe822a0d9cee932e28c86c50c167894eb",
+      "candidate_history": [
+        {
+          "version": "0.2",
+          "path": "characters/pacifista/references/candidates/reference-sheet-v0.2-european-3view.webp",
+          "sha256": "1bbb59adece5c532383e316e46f984fbe822a0d9cee932e28c86c50c167894eb",
+          "notes": "European three-view face/body reference sheet; awaiting owner approval."
+        }
+      ]
     }
   ],
   "reference_standard": {
