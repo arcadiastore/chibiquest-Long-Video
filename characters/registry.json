@@ -64,13 +64,13 @@
       "id": "CQ-CHAR-NAMI",
       "slug": "nami",
       "name": "Nami",
-      "identity_version": "0.4-candidate",
+      "identity_version": "0.5-candidate",
       "status": "candidate-awaiting-owner-approval",
       "canonical_dir": "characters/nami/references/canonical",
       "reference_sheet": null,
       "sha256": null,
-      "candidate_reference_sheet": "characters/nami/references/candidates/reference-sheet-v0.4-gemini-3view.jpg",
-      "candidate_sha256": "77ff2121afd6d74010cf51a77e72ee1a9a10b9312adb20725ae21186a049588b",
+      "candidate_reference_sheet": "characters/nami/references/candidates/reference-sheet-v0.5-gemini-3view.jpg",
+      "candidate_sha256": "84c348151d48b232de2269114e4eb3f00ab61106dfef28efe57b7814cff56942",
       "body_direction": "Very voluptuous extreme-hourglass figure: very large full breasts, very narrow waist, very wide hips, very large round prominent buttocks; tastefully clothed",
       "candidate_history": [
         {
@@ -79,6 +79,13 @@
           "sha256": "77ff2121afd6d74010cf51a77e72ee1a9a10b9312adb20725ae21186a049588b",
           "source": "Google Gemini",
           "notes": "Robin side/back curves substantially increased. Nami further enlargement was refused by Gemini and tattoo still duplicates in some panels."
+        },
+        {
+          "version": "0.5",
+          "path": "characters/nami/references/candidates/reference-sheet-v0.5-gemini-3view.jpg",
+          "sha256": "84c348151d48b232de2269114e4eb3f00ab61106dfef28efe57b7814cff56942",
+          "source": "Google Gemini",
+          "notes": "Duplicate tattoo fragments removed; exactly one pinwheel-and-tangerine tattoo on left shoulder/upper arm."
         }
       ]
     },

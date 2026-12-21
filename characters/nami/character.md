@@ -37,3 +37,5 @@ Owner direction updated 2026-12-21: female characters should be beautiful, sexy,
 Owner body direction: voluptuous hourglass figure with large full breasts, narrow waist, wide hips, and large round buttocks, tastefully clothed.
 
 - Gemini candidate v0.4: `references/candidates/reference-sheet-v0.4-gemini-3view.jpg` (SHA-256 `77ff2121afd6d74010cf51a77e72ee1a9a10b9312adb20725ae21186a049588b`), awaiting owner approval.
+
+- Gemini candidate v0.5: `references/candidates/reference-sheet-v0.5-gemini-3view.jpg` (SHA-256 `84c348151d48b232de2269114e4eb3f00ab61106dfef28efe57b7814cff56942`), duplicate tattoo fixed, awaiting owner approval.
