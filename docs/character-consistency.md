@@ -4,9 +4,18 @@ The goal is for the same fictional live-action actor to be recognisable across e
 
 ## Canonical identity pack
 
+Owner-approved reference format (2026-12-21):
+
+- One photo in a **2-row × 3-column** layout.
+- Top row: face/head close-up from **front, side, and back**.
+- Bottom row: full body from **front, side, and back**.
+- Human characters use **European-looking adult actors**.
+- Female characters use **beautiful and cute European adult actresses**.
+- The same actor, face, hair, body proportions, and costume must appear in all six panels.
+
 Each close-up character must have:
 
-- `reference-sheet.webp` — front, three-quarter left/right, profile, expressions, full body.
+- `reference-sheet.webp` — the approved 3-view face/body sheet above.
 - `face-front.webp`
 - `face-three-quarter-left.webp`
 - `face-three-quarter-right.webp`
@@ -42,7 +51,8 @@ Candidate sheets are not canonical until the owner approves them. After approval
 
 ## Known candidate corrections before approval
 
-- Zoro candidate currently shows a post-timeskip-style eye scar and chest scar. For pre-timeskip Sabaody, regenerate or edit those out before approval.
-- Sanji candidate makes the spiral eyebrow look like a forehead mark. Keep the eyebrow subtle and attached to the brow line.
-- Robin candidate wardrobe is a candidate only; lock one Sabaody outfit before keyframes.
-- Luffy candidate is the strongest identity anchor; preserve scar under the left eye and straw-hat proportions.
+- European 3-view v0.2 candidates for Luffy, Zoro, and Sanji are ready for owner approval.
+- Zoro v0.2 removes the post-timeskip eye/chest scars.
+- Sanji v0.2 keeps the spiral eyebrow; approve only if its placement looks natural enough.
+- Robin and Nami still need beautiful/cute European 3-view sheets.
+- Preserve Luffy scar under the left eye and straw-hat proportions.

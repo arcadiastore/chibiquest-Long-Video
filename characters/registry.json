@@ -7,36 +7,36 @@
       "slug": "luffy",
       "name": "Monkey D. Luffy",
       "identity_version": "v1.0-candidate",
-      "status": "candidate",
+      "status": "candidate-european-3view-pending-approval",
       "canonical_dir": "characters/luffy/references/canonical",
       "reference_sheet": null,
       "sha256": null,
-      "candidate_reference_sheet": "characters/luffy/references/candidates/reference-sheet-v0.1.webp",
-      "candidate_sha256": "1b361e5d109ed2e57ab7de167079c8e1e2cb077100d3fb29a39efc6ae604cc0f"
+      "candidate_reference_sheet": "characters/luffy/references/candidates/reference-sheet-v0.2-european-3view.webp",
+      "candidate_sha256": "6e9d243d8c99b6357d837c61806f77622df66ac960fc24818924d7f331c07688"
     },
     {
       "id": "CQ-CHAR-ZORO",
       "slug": "zoro",
       "name": "Roronoa Zoro",
       "identity_version": "v1.0-candidate",
-      "status": "candidate-needs-correction",
+      "status": "candidate-european-3view-pending-approval",
       "canonical_dir": "characters/zoro/references/canonical",
       "reference_sheet": null,
       "sha256": null,
-      "candidate_reference_sheet": "characters/zoro/references/candidates/reference-sheet-v0.1.webp",
-      "candidate_sha256": "c5aa96be510e410802a5c3fba6a37fb1e676673a45d8bda014c6eafb2e11f975"
+      "candidate_reference_sheet": "characters/zoro/references/candidates/reference-sheet-v0.2-european-3view.webp",
+      "candidate_sha256": "1efa32f880126d6fec3971cc36dd3c0e1fc2b8e414bc8ad71252c971b53e1aa5"
     },
     {
       "id": "CQ-CHAR-SANJI",
       "slug": "sanji",
       "name": "Sanji",
       "identity_version": "v1.0-candidate",
-      "status": "candidate-needs-correction",
+      "status": "candidate-european-3view-pending-approval",
       "canonical_dir": "characters/sanji/references/canonical",
       "reference_sheet": null,
       "sha256": null,
-      "candidate_reference_sheet": "characters/sanji/references/candidates/reference-sheet-v0.1.webp",
-      "candidate_sha256": "69f221d76d38a4f13d0457aeae9b6a775e0dc993e366f06f84c37716468f941a"
+      "candidate_reference_sheet": "characters/sanji/references/candidates/reference-sheet-v0.2-european-3view.webp",
+      "candidate_sha256": "7e2c2c27f50245206695efb2eefc811970360e74484d4881de425d2250717ce8"
     },
     {
       "id": "CQ-CHAR-ROBIN",
@@ -48,7 +48,8 @@
       "reference_sheet": null,
       "sha256": null,
       "candidate_reference_sheet": "characters/robin/references/candidates/reference-sheet-v0.1.webp",
-      "candidate_sha256": "03dd785f02137e4021c8b2a8053678045fe8b788a76a3aacc210a7485b2d2274"
+      "candidate_sha256": "03dd785f02137e4021c8b2a8053678045fe8b788a76a3aacc210a7485b2d2274",
+      "casting_note": "Beautiful and cute European adult actress; 3-view face/body sheet pending"
     },
     {
       "id": "CQ-CHAR-NAMI",
@@ -58,7 +59,8 @@
       "status": "not-created",
       "canonical_dir": "characters/nami/references/canonical",
       "reference_sheet": null,
-      "sha256": null
+      "sha256": null,
+      "casting_note": "Beautiful and cute European adult actress; 3-view face/body sheet pending"
     },
     {
       "id": "CQ-CHAR-USOPP",
@@ -120,5 +122,11 @@
       "reference_sheet": null,
       "sha256": null
     }
-  ]
+  ],
+  "reference_standard": {
+    "layout": "One photo, 2 rows x 3 columns: face/head front-side-back on top; full body front-side-back below",
+    "casting": "European-looking adult actors for human characters",
+    "female_characters": "Beautiful and cute European adult actresses",
+    "rule": "The same actor, face, hair, body proportions, and costume must appear in every panel and every video"
+  }
 }
