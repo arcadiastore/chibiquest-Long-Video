@@ -24,8 +24,12 @@ Do not use this character in a close-up until the reference sheet and face crops
 
 ## Casting direction
 
-Beautiful and cute European adult actress. Reference must be one photo with face/head and full body from front, side, and back.
+Beautiful, sexy, elegant, and captivating European adult actress. Reference must be one photo with face/head and full body from front, side, and back.
 
 ## European 3-view candidate
 
-`references/candidates/reference-sheet-v0.2-european-3view.webp` contains face/head and full body from front, side, and back in one photo. Beautiful/cute European direction requested; verify the face reads sufficiently European before approval. Pending owner approval.
+`references/candidates/reference-sheet-v0.2-european-3view.webp` contains face/head and full body from front, side, and back in one photo. Beautiful, sexy, elegant, and captivating European direction requested; verify the face reads sufficiently European before approval. Pending owner approval.
+
+## v0.3 correction
+
+Owner direction updated 2026-12-21: female characters should be beautiful, sexy, elegant, and captivating, not cute. Current candidate: `references/candidates/reference-sheet-v0.3-european-3view.webp`. Pending owner approval.

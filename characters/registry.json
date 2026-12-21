@@ -47,8 +47,8 @@
       "canonical_dir": "characters/robin/references/canonical",
       "reference_sheet": null,
       "sha256": null,
-      "candidate_reference_sheet": "characters/robin/references/candidates/reference-sheet-v0.2-european-3view.webp",
-      "candidate_sha256": "df5b15a27963ea97418cba94fce6d11d41285051e138c5bfe0bf0a5e8e63068b"
+      "candidate_reference_sheet": "characters/robin/references/candidates/reference-sheet-v0.3-european-3view.webp",
+      "candidate_sha256": "745e5685c3bbbf1ef1c2fe652323c6931760520d36a0c5fd33683a8d347c5f07"
     },
     {
       "id": "CQ-CHAR-NAMI",
@@ -59,8 +59,8 @@
       "canonical_dir": "characters/nami/references/canonical",
       "reference_sheet": null,
       "sha256": null,
-      "candidate_reference_sheet": "characters/nami/references/candidates/reference-sheet-v0.2-european-3view.webp",
-      "candidate_sha256": "7aa1e9ed3b5f5d968d3a01018812ffd8a52808508403b25a4549cc5df9a5a4a1"
+      "candidate_reference_sheet": "characters/nami/references/candidates/reference-sheet-v0.3-european-3view.webp",
+      "candidate_sha256": "1c092f792ffdfc136c0ceaa633be29a4921291a0a08d34bda83e7b7ae6b9bc05"
     },
     {
       "id": "CQ-CHAR-USOPP",
@@ -130,7 +130,7 @@
   "reference_standard": {
     "layout": "One photo, 2 rows x 3 columns: face/head front-side-back on top; full body front-side-back below",
     "casting": "European-looking adult actors for human characters",
-    "female_characters": "Beautiful and cute European adult actresses",
+    "female_characters": "Beautiful, sexy, elegant, and captivating European adult actresses",
     "rule": "The same actor, face, hair, body proportions, and costume must appear in every panel and every video"
   }
 }
