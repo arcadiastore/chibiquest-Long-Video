@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "identity_policy": "Canonical references are shared across all videos. Project folders must not redefine faces.",
+  "characters": [
+    {
+      "id": "CQ-CHAR-LUFFY",
+      "slug": "luffy",
+      "name": "Monkey D. Luffy",
+      "identity_version": "v1.0-candidate",
+      "status": "candidate",
+      "canonical_dir": "characters/luffy/references/canonical",
+      "reference_sheet": null,
+      "sha256": null,
+      "candidate_reference_sheet": "characters/luffy/references/candidates/reference-sheet-v0.1.webp",
+      "candidate_sha256": "1b361e5d109ed2e57ab7de167079c8e1e2cb077100d3fb29a39efc6ae604cc0f"
+    },
+    {
+      "id": "CQ-CHAR-ZORO",
+      "slug": "zoro",
+      "name": "Roronoa Zoro",
+      "identity_version": "v1.0-candidate",
+      "status": "candidate-needs-correction",
+      "canonical_dir": "characters/zoro/references/canonical",
+      "reference_sheet": null,
+      "sha256": null,
+      "candidate_reference_sheet": "characters/zoro/references/candidates/reference-sheet-v0.1.webp",
+      "candidate_sha256": "c5aa96be510e410802a5c3fba6a37fb1e676673a45d8bda014c6eafb2e11f975"
+    },
+    {
+      "id": "CQ-CHAR-SANJI",
+      "slug": "sanji",
+      "name": "Sanji",
+      "identity_version": "v1.0-candidate",
+      "status": "candidate-needs-correction",
+      "canonical_dir": "characters/sanji/references/canonical",
+      "reference_sheet": null,
+      "sha256": null,
+      "candidate_reference_sheet": "characters/sanji/references/candidates/reference-sheet-v0.1.webp",
+      "candidate_sha256": "69f221d76d38a4f13d0457aeae9b6a775e0dc993e366f06f84c37716468f941a"
+    },
+    {
+      "id": "CQ-CHAR-ROBIN",
+      "slug": "robin",
+      "name": "Nico Robin",
+      "identity_version": "v1.0-candidate",
+      "status": "candidate",
+      "canonical_dir": "characters/robin/references/canonical",
+      "reference_sheet": null,
+      "sha256": null,
+      "candidate_reference_sheet": "characters/robin/references/candidates/reference-sheet-v0.1.webp",
+      "candidate_sha256": "03dd785f02137e4021c8b2a8053678045fe8b788a76a3aacc210a7485b2d2274"
+    },
+    {
+      "id": "CQ-CHAR-NAMI",
+      "slug": "nami",
+      "name": "Nami",
+      "identity_version": "v1.0-candidate",
+      "status": "not-created",
+      "canonical_dir": "characters/nami/references/canonical",
+      "reference_sheet": null,
+      "sha256": null
+    },
+    {
+      "id": "CQ-CHAR-USOPP",
+      "slug": "usopp",
+      "name": "Usopp",
+      "identity_version": "v1.0-candidate",
+      "status": "not-created",
+      "canonical_dir": "characters/usopp/references/canonical",
+      "reference_sheet": null,
+      "sha256": null
+    },
+    {
+      "id": "CQ-CHAR-CHOPPER",
+      "slug": "chopper",
+      "name": "Tony Tony Chopper",
+      "identity_version": "v1.0-candidate",
+      "status": "not-created",
+      "canonical_dir": "characters/chopper/references/canonical",
+      "reference_sheet": null,
+      "sha256": null
+    },
+    {
+      "id": "CQ-CHAR-FRANKY",
+      "slug": "franky",
+      "name": "Franky",
+      "identity_version": "v1.0-candidate",
+      "status": "not-created",
+      "canonical_dir": "characters/franky/references/canonical",
+      "reference_sheet": null,
+      "sha256": null
+    },
+    {
+      "id": "CQ-CHAR-BROOK",
+      "slug": "brook",
+      "name": "Brook",
+      "identity_version": "v1.0-candidate",
+      "status": "not-created",
+      "canonical_dir": "characters/brook/references/canonical",
+      "reference_sheet": null,
+      "sha256": null
+    },
+    {
+      "id": "CQ-CHAR-KUMA",
+      "slug": "kuma",
+      "name": "Bartholomew Kuma",
+      "identity_version": "v1.0-candidate",
+      "status": "not-created",
+      "canonical_dir": "characters/kuma/references/canonical",
+      "reference_sheet": null,
+      "sha256": null
+    },
+    {
+      "id": "CQ-CHAR-PACIFISTA",
+      "slug": "pacifista",
+      "name": "Pacifista",
+      "identity_version": "v1.0-candidate",
+      "status": "not-created",
+      "canonical_dir": "characters/pacifista/references/canonical",
+      "reference_sheet": null,
+      "sha256": null
+    }
+  ]
+}
