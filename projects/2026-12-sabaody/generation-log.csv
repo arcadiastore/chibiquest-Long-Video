@@ -15,3 +15,7 @@ date,shot_id,tool,model,model_version,seed,reference_files,reference_strength,pr
 2026-12-21,S14,media.image_gen,,,,characters/kuma/references/canonical/reference-sheet-v1.0.webp,,prompts/image-prompts.md,keyframes/s14-keyframe-v01.webp,keyframe-ready,Canonical v1.0 references where applicable
 2026-12-21,S15,media.image_gen,,,,characters/robin/references/canonical/reference-sheet-v1.0.jpg;characters/luffy/references/canonical/reference-sheet-v1.0.webp,,prompts/image-prompts.md,keyframes/s15-keyframe-v01.webp,keyframe-ready,Canonical v1.0 references where applicable
 2026-12-21,S16,media.image_gen,,,,characters/luffy/references/canonical/reference-sheet-v1.0.webp,,prompts/image-prompts.md,keyframes/s16-keyframe-v01.webp,keyframe-ready,Canonical v1.0 references where applicable
+2026-12-21,S17,media.image_gen,,,,,,prompts/image-prompts.md,keyframes/s17-keyframe-v01.webp,keyframe-ready,Canonical v1.0 references where applicable
+2026-12-21,S18,media.image_gen,,,,characters/luffy/references/canonical/reference-sheet-v1.0.webp,,prompts/image-prompts.md,keyframes/s18-keyframe-v01.webp,keyframe-ready,Canonical v1.0 references where applicable
+2026-12-21,S19,media.image_gen,,,,,,prompts/image-prompts.md,keyframes/s19-keyframe-v01.webp,keyframe-ready,Canonical v1.0 references where applicable
+2026-12-21,S20,media.image_gen,,,,,,prompts/image-prompts.md,keyframes/s20-keyframe-v01.webp,keyframe-ready,Canonical v1.0 references where applicable
