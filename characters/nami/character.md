@@ -41,3 +41,5 @@ Owner body direction: voluptuous hourglass figure with large full breasts, narro
 - Gemini candidate v0.5: `references/candidates/reference-sheet-v0.5-gemini-3view.jpg` (SHA-256 `84c348151d48b232de2269114e4eb3f00ab61106dfef28efe57b7814cff56942`), duplicate tattoo fixed, awaiting owner approval.
 
 - Gemini candidate v0.6: `references/candidates/reference-sheet-v0.6-gemini-3view.jpg` (SHA-256 `a911a9a12cfe7558e25ffe989f523a5501a596a65c831e515546f3d9e1e103ce`), slimmer waist, single tattoo, awaiting owner approval.
+
+- Canonical v1.0 approved by Yahana on 2026-12-21: `references/canonical/reference-sheet-v1.0.jpg` (SHA-256 `a911a9a12cfe7558e25ffe989f523a5501a596a65c831e515546f3d9e1e103ce`). Do not edit in place; any face change requires a new approved identity version.

@@ -37,3 +37,5 @@ Owner direction updated 2026-12-21: female characters should be beautiful, sexy,
 Owner body direction: voluptuous hourglass figure with large full breasts, narrow waist, wide hips, and large round buttocks, tastefully clothed.
 
 - Gemini candidate v0.4: `references/candidates/reference-sheet-v0.4-gemini-3view.jpg` (SHA-256 `0432237af53657ca3d95e5021d050f1557f4fbc7b8d9f134a9c13f44b5d123ea`), awaiting owner approval.
+
+- Canonical v1.0 approved by Yahana on 2026-12-21: `references/canonical/reference-sheet-v1.0.jpg` (SHA-256 `0432237af53657ca3d95e5021d050f1557f4fbc7b8d9f134a9c13f44b5d123ea`). Do not edit in place; any face change requires a new approved identity version.

@@ -6,47 +6,53 @@
       "id": "CQ-CHAR-LUFFY",
       "slug": "luffy",
       "name": "Monkey D. Luffy",
-      "identity_version": "v1.0-candidate",
-      "status": "candidate-european-3view-pending-approval",
+      "identity_version": "1.0",
+      "status": "approved",
       "canonical_dir": "characters/luffy/references/canonical",
-      "reference_sheet": null,
-      "sha256": null,
+      "reference_sheet": "characters/luffy/references/canonical/reference-sheet-v1.0.webp",
+      "sha256": "6e9d243d8c99b6357d837c61806f77622df66ac960fc24818924d7f331c07688",
       "candidate_reference_sheet": "characters/luffy/references/candidates/reference-sheet-v0.2-european-3view.webp",
-      "candidate_sha256": "6e9d243d8c99b6357d837c61806f77622df66ac960fc24818924d7f331c07688"
+      "candidate_sha256": "6e9d243d8c99b6357d837c61806f77622df66ac960fc24818924d7f331c07688",
+      "approved_by": "Yahana",
+      "approved_at": "2026-12-21T19:54:18+08:00"
     },
     {
       "id": "CQ-CHAR-ZORO",
       "slug": "zoro",
       "name": "Roronoa Zoro",
-      "identity_version": "v1.0-candidate",
-      "status": "candidate-european-3view-pending-approval",
+      "identity_version": "1.0",
+      "status": "approved",
       "canonical_dir": "characters/zoro/references/canonical",
-      "reference_sheet": null,
-      "sha256": null,
+      "reference_sheet": "characters/zoro/references/canonical/reference-sheet-v1.0.webp",
+      "sha256": "1efa32f880126d6fec3971cc36dd3c0e1fc2b8e414bc8ad71252c971b53e1aa5",
       "candidate_reference_sheet": "characters/zoro/references/candidates/reference-sheet-v0.2-european-3view.webp",
-      "candidate_sha256": "1efa32f880126d6fec3971cc36dd3c0e1fc2b8e414bc8ad71252c971b53e1aa5"
+      "candidate_sha256": "1efa32f880126d6fec3971cc36dd3c0e1fc2b8e414bc8ad71252c971b53e1aa5",
+      "approved_by": "Yahana",
+      "approved_at": "2026-12-21T19:54:18+08:00"
     },
     {
       "id": "CQ-CHAR-SANJI",
       "slug": "sanji",
       "name": "Sanji",
-      "identity_version": "v1.0-candidate",
-      "status": "candidate-european-3view-pending-approval",
+      "identity_version": "1.0",
+      "status": "approved",
       "canonical_dir": "characters/sanji/references/canonical",
-      "reference_sheet": null,
-      "sha256": null,
+      "reference_sheet": "characters/sanji/references/canonical/reference-sheet-v1.0.webp",
+      "sha256": "7e2c2c27f50245206695efb2eefc811970360e74484d4881de425d2250717ce8",
       "candidate_reference_sheet": "characters/sanji/references/candidates/reference-sheet-v0.2-european-3view.webp",
-      "candidate_sha256": "7e2c2c27f50245206695efb2eefc811970360e74484d4881de425d2250717ce8"
+      "candidate_sha256": "7e2c2c27f50245206695efb2eefc811970360e74484d4881de425d2250717ce8",
+      "approved_by": "Yahana",
+      "approved_at": "2026-12-21T19:54:18+08:00"
     },
     {
       "id": "CQ-CHAR-ROBIN",
       "slug": "robin",
       "name": "Nico Robin",
-      "identity_version": "0.4-candidate",
-      "status": "candidate-awaiting-owner-approval",
+      "identity_version": "1.0",
+      "status": "approved",
       "canonical_dir": "characters/robin/references/canonical",
-      "reference_sheet": null,
-      "sha256": null,
+      "reference_sheet": "characters/robin/references/canonical/reference-sheet-v1.0.jpg",
+      "sha256": "0432237af53657ca3d95e5021d050f1557f4fbc7b8d9f134a9c13f44b5d123ea",
       "candidate_reference_sheet": "characters/robin/references/candidates/reference-sheet-v0.4-gemini-3view.jpg",
       "candidate_sha256": "0432237af53657ca3d95e5021d050f1557f4fbc7b8d9f134a9c13f44b5d123ea",
       "body_direction": "Very voluptuous extreme-hourglass figure: very large full breasts, very narrow waist, very wide hips, very large round prominent buttocks; tastefully clothed",
@@ -58,17 +64,19 @@
           "source": "Google Gemini",
           "notes": "Side/back curves substantially increased after owner feedback."
         }
-      ]
+      ],
+      "approved_by": "Yahana",
+      "approved_at": "2026-12-21T19:54:18+08:00"
     },
     {
       "id": "CQ-CHAR-NAMI",
       "slug": "nami",
       "name": "Nami",
-      "identity_version": "0.6-candidate",
-      "status": "candidate-awaiting-owner-approval",
+      "identity_version": "1.0",
+      "status": "approved",
       "canonical_dir": "characters/nami/references/canonical",
-      "reference_sheet": null,
-      "sha256": null,
+      "reference_sheet": "characters/nami/references/canonical/reference-sheet-v1.0.jpg",
+      "sha256": "a911a9a12cfe7558e25ffe989f523a5501a596a65c831e515546f3d9e1e103ce",
       "candidate_reference_sheet": "characters/nami/references/candidates/reference-sheet-v0.6-gemini-3view.jpg",
       "candidate_sha256": "a911a9a12cfe7558e25ffe989f523a5501a596a65c831e515546f3d9e1e103ce",
       "body_direction": "Very voluptuous extreme-hourglass figure: very large full breasts, very narrow waist, very wide hips, very large round prominent buttocks; tastefully clothed",
@@ -94,41 +102,47 @@
           "source": "Google Gemini",
           "notes": "Waist made slimmer and more concave using Robin proportions as reference; exactly one tattoo retained. Gemini refused a further more-extreme waist edit."
         }
-      ]
+      ],
+      "approved_by": "Yahana",
+      "approved_at": "2026-12-21T19:54:18+08:00"
     },
     {
       "id": "CQ-CHAR-USOPP",
       "slug": "usopp",
       "name": "Usopp",
-      "identity_version": "v1.0-candidate",
-      "status": "candidate-european-3view-pending-approval",
+      "identity_version": "1.0",
+      "status": "approved",
       "canonical_dir": "characters/usopp/references/canonical",
-      "reference_sheet": null,
-      "sha256": null,
+      "reference_sheet": "characters/usopp/references/canonical/reference-sheet-v1.0.webp",
+      "sha256": "31ced734c5b128f03bdfd9d93483ca71fdb8251946c38843d660d18d6f479459",
       "candidate_reference_sheet": "characters/usopp/references/candidates/reference-sheet-v0.2-european-3view.webp",
-      "candidate_sha256": "31ced734c5b128f03bdfd9d93483ca71fdb8251946c38843d660d18d6f479459"
+      "candidate_sha256": "31ced734c5b128f03bdfd9d93483ca71fdb8251946c38843d660d18d6f479459",
+      "approved_by": "Yahana",
+      "approved_at": "2026-12-21T19:54:18+08:00"
     },
     {
       "id": "CQ-CHAR-CHOPPER",
       "slug": "chopper",
       "name": "Tony Tony Chopper",
-      "identity_version": "v1.0-candidate",
-      "status": "candidate-european-3view-pending-approval",
+      "identity_version": "1.0",
+      "status": "approved",
       "canonical_dir": "characters/chopper/references/canonical",
-      "reference_sheet": null,
-      "sha256": null,
+      "reference_sheet": "characters/chopper/references/canonical/reference-sheet-v1.0.webp",
+      "sha256": "b1a61be62ffaaa59741d49a114aa191673e74c332d49e40d9e815dc8df892fb7",
       "candidate_reference_sheet": "characters/chopper/references/candidates/reference-sheet-v0.2-european-3view.webp",
-      "candidate_sha256": "b1a61be62ffaaa59741d49a114aa191673e74c332d49e40d9e815dc8df892fb7"
+      "candidate_sha256": "b1a61be62ffaaa59741d49a114aa191673e74c332d49e40d9e815dc8df892fb7",
+      "approved_by": "Yahana",
+      "approved_at": "2026-12-21T19:54:18+08:00"
     },
     {
       "id": "CQ-CHAR-FRANKY",
       "slug": "franky",
       "name": "Franky",
-      "identity_version": "0.2-candidate",
-      "status": "candidate-awaiting-owner-approval",
+      "identity_version": "1.0",
+      "status": "approved",
       "canonical_dir": "characters/franky/references/canonical",
-      "reference_sheet": null,
-      "sha256": null,
+      "reference_sheet": "characters/franky/references/canonical/reference-sheet-v1.0.webp",
+      "sha256": "ba48948946e35babd3bb13bec966952608047ee2ff38a4c799877b5e4535a6a1",
       "candidate_reference_sheet": "characters/franky/references/candidates/reference-sheet-v0.2-european-3view.webp",
       "candidate_sha256": "ba48948946e35babd3bb13bec966952608047ee2ff38a4c799877b5e4535a6a1",
       "candidate_history": [
@@ -138,17 +152,19 @@
           "sha256": "ba48948946e35babd3bb13bec966952608047ee2ff38a4c799877b5e4535a6a1",
           "notes": "European three-view face/body reference sheet; awaiting owner approval."
         }
-      ]
+      ],
+      "approved_by": "Yahana",
+      "approved_at": "2026-12-21T19:54:18+08:00"
     },
     {
       "id": "CQ-CHAR-BROOK",
       "slug": "brook",
       "name": "Brook",
-      "identity_version": "0.2-candidate",
-      "status": "candidate-awaiting-owner-approval",
+      "identity_version": "1.0",
+      "status": "approved",
       "canonical_dir": "characters/brook/references/canonical",
-      "reference_sheet": null,
-      "sha256": null,
+      "reference_sheet": "characters/brook/references/canonical/reference-sheet-v1.0.webp",
+      "sha256": "69e37d11078299f03001028ec4fe3faeec72661957e2fc074c38d1fecb89b53a",
       "candidate_reference_sheet": "characters/brook/references/candidates/reference-sheet-v0.2-european-3view.webp",
       "candidate_sha256": "69e37d11078299f03001028ec4fe3faeec72661957e2fc074c38d1fecb89b53a",
       "candidate_history": [
@@ -158,17 +174,19 @@
           "sha256": "69e37d11078299f03001028ec4fe3faeec72661957e2fc074c38d1fecb89b53a",
           "notes": "European three-view face/body reference sheet; awaiting owner approval."
         }
-      ]
+      ],
+      "approved_by": "Yahana",
+      "approved_at": "2026-12-21T19:54:18+08:00"
     },
     {
       "id": "CQ-CHAR-KUMA",
       "slug": "kuma",
       "name": "Bartholomew Kuma",
-      "identity_version": "0.2-candidate",
-      "status": "candidate-awaiting-owner-approval",
+      "identity_version": "1.0",
+      "status": "approved",
       "canonical_dir": "characters/kuma/references/canonical",
-      "reference_sheet": null,
-      "sha256": null,
+      "reference_sheet": "characters/kuma/references/canonical/reference-sheet-v1.0.webp",
+      "sha256": "35d3ae85de3f1b4f3afd1e60ea0c78db9653e3465d6c7bc7d0bcecfa894a16d2",
       "candidate_reference_sheet": "characters/kuma/references/candidates/reference-sheet-v0.2-european-3view.webp",
       "candidate_sha256": "35d3ae85de3f1b4f3afd1e60ea0c78db9653e3465d6c7bc7d0bcecfa894a16d2",
       "candidate_history": [
@@ -178,17 +196,19 @@
           "sha256": "35d3ae85de3f1b4f3afd1e60ea0c78db9653e3465d6c7bc7d0bcecfa894a16d2",
           "notes": "European three-view face/body reference sheet; awaiting owner approval."
         }
-      ]
+      ],
+      "approved_by": "Yahana",
+      "approved_at": "2026-12-21T19:54:18+08:00"
     },
     {
       "id": "CQ-CHAR-PACIFISTA",
       "slug": "pacifista",
       "name": "Pacifista",
-      "identity_version": "0.2-candidate",
-      "status": "candidate-awaiting-owner-approval",
+      "identity_version": "1.0",
+      "status": "approved",
       "canonical_dir": "characters/pacifista/references/canonical",
-      "reference_sheet": null,
-      "sha256": null,
+      "reference_sheet": "characters/pacifista/references/canonical/reference-sheet-v1.0.webp",
+      "sha256": "1bbb59adece5c532383e316e46f984fbe822a0d9cee932e28c86c50c167894eb",
       "candidate_reference_sheet": "characters/pacifista/references/candidates/reference-sheet-v0.2-european-3view.webp",
       "candidate_sha256": "1bbb59adece5c532383e316e46f984fbe822a0d9cee932e28c86c50c167894eb",
       "candidate_history": [
@@ -198,7 +218,9 @@
           "sha256": "1bbb59adece5c532383e316e46f984fbe822a0d9cee932e28c86c50c167894eb",
           "notes": "European three-view face/body reference sheet; awaiting owner approval."
         }
-      ]
+      ],
+      "approved_by": "Yahana",
+      "approved_at": "2026-12-21T19:54:18+08:00"
     }
   ],
   "reference_standard": {
