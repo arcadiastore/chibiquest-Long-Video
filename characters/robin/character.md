@@ -33,3 +33,5 @@ Beautiful, sexy, elegant, and captivating European adult actress. Reference must
 ## v0.3 correction
 
 Owner direction updated 2026-12-21: female characters should be beautiful, sexy, elegant, and captivating, not cute. Current candidate: `references/candidates/reference-sheet-v0.3-european-3view.webp`. Pending owner approval.
+
+Owner body direction: voluptuous hourglass figure with large full breasts, narrow waist, wide hips, and large round buttocks, tastefully clothed.

@@ -10,7 +10,7 @@ Owner-approved reference format (2026-12-21):
 - Top row: face/head close-up from **front, side, and back**.
 - Bottom row: full body from **front, side, and back**.
 - Human characters use **European-looking adult actors**.
-- Female characters use **beautiful, sexy, elegant, and captivating European adult actresses**.
+- Female characters use **beautiful, sexy, elegant, and captivating European adult actresses with voluptuous hourglass figures, large full breasts, narrow waists, wide hips, and large round buttocks, tastefully clothed**.
 - The same actor, face, hair, body proportions, and costume must appear in all six panels.
 
 Each close-up character must have:
