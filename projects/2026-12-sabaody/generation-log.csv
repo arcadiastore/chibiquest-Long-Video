@@ -1,1 +1,5 @@
 date,shot_id,tool,model,model_version,seed,reference_files,reference_strength,prompt_file,output_file,status,notes
+2026-12-21,S01,media.image_gen,,,,characters/luffy/references/canonical/reference-sheet-v1.0.webp;characters/kuma/references/canonical/reference-sheet-v1.0.webp,,prompts/image-prompts.md,keyframes/s01-keyframe-v01.webp,keyframe-ready,Canonical v1.0 references where applicable
+2026-12-21,S02,media.image_gen,,,,,,prompts/image-prompts.md,keyframes/s02-keyframe-v01.webp,keyframe-ready,Canonical v1.0 references where applicable
+2026-12-21,S03,media.image_gen,,,,,,prompts/image-prompts.md,keyframes/s03-keyframe-v01.webp,keyframe-ready,Canonical v1.0 references where applicable
+2026-12-21,S04,media.image_gen,,,,characters/luffy/references/canonical/reference-sheet-v1.0.webp;characters/zoro/references/canonical/reference-sheet-v1.0.webp;characters/sanji/references/canonical/reference-sheet-v1.0.webp,,prompts/image-prompts.md,keyframes/s04-keyframe-v01.webp,keyframe-ready,Canonical v1.0 references where applicable
