@@ -18,3 +18,12 @@
 - [ ] Thumbnail uses the canonical face and does not promise a missing scene.
 - [ ] Description, pinned comment, end screen, and Related Video links are ready.
 - [ ] Full final export watched once before premiere.
+
+## International English checks
+
+- [ ] Narration and dialogue are in clear international English.
+- [ ] Dialogue is original and does not imitate an official voice actor.
+- [ ] English subtitles were checked manually against the final audio.
+- [ ] Names are spelled and pronounced consistently.
+- [ ] Title and thumbnail text communicate the promise without Indonesian slang.
+- [ ] Description and pinned comment are written for international viewers.

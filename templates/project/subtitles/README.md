@@ -1,3 +1,3 @@
-# templates/project/subtitles
+# Subtitles
 
-Project subtitles assets. Record generation settings and approvals; link characters by canonical ID/version.
+Store manually checked subtitle files here. For an international release, provide English subtitles that match the final narration and dialogue exactly enough to preserve meaning, names, and timing.

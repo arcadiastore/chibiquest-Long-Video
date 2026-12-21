@@ -24,3 +24,9 @@ Copy `templates/project/` to `projects/<yyyy-mm-arc>/`. Never place the only cop
 - Export: `sabaody_final_1080p24_v01.mp4`
 
 Use lowercase ASCII, hyphens/underscores, and two-digit versions. Never overwrite an approved asset; create a new version.
+
+## International English script lock
+
+Before clip generation, lock the timed English narration and any original dialogue in `script/narration-en.md`. The script must identify the narrator, dialogue speakers, pauses, pronunciation, and subtitle cues. Character dialogue is sparse and original, never copied official dialogue or an imitation of an official voice.
+
+For an overseas audience, check the hook, title, thumbnail text, subtitles, description, and pinned comment in English before publish lock. See `docs/international-audience.md`.

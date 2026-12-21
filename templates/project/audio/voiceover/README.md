@@ -1,3 +1,3 @@
-# templates/project/audio/voiceover
+# Voiceover
 
-Project audio/voiceover assets. Record generation settings and approvals; link characters by canonical ID/version.
+Store narration and dialogue takes here. Record the voice, language, script version, pronunciation notes, and approval status. Do not imitate an official voice actor.

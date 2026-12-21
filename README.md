@@ -23,3 +23,7 @@ Production repository for ChibiQuest ID long-form, fan-made AI tribute videos.
 ## Non-negotiable identity rule
 
 A character face is defined once in `characters/registry.json` and its canonical reference pack. A project may change costume, age presentation only when the story requires it, lighting, expression, and camera angle. It may not silently replace the actor/face. Any intentional face change creates a new character version and requires owner approval.
+
+## International audience
+
+ChibiQuest long-form videos target international English-speaking viewers first. Read `docs/international-audience.md` before writing narration, dialogue, subtitles, or publishing metadata.
