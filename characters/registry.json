@@ -43,44 +43,48 @@
       "slug": "robin",
       "name": "Nico Robin",
       "identity_version": "v1.0-candidate",
-      "status": "candidate",
+      "status": "candidate-european-3view-pending-approval",
       "canonical_dir": "characters/robin/references/canonical",
       "reference_sheet": null,
       "sha256": null,
-      "candidate_reference_sheet": "characters/robin/references/candidates/reference-sheet-v0.1.webp",
-      "candidate_sha256": "03dd785f02137e4021c8b2a8053678045fe8b788a76a3aacc210a7485b2d2274",
-      "casting_note": "Beautiful and cute European adult actress; 3-view face/body sheet pending"
+      "candidate_reference_sheet": "characters/robin/references/candidates/reference-sheet-v0.2-european-3view.webp",
+      "candidate_sha256": "df5b15a27963ea97418cba94fce6d11d41285051e138c5bfe0bf0a5e8e63068b"
     },
     {
       "id": "CQ-CHAR-NAMI",
       "slug": "nami",
       "name": "Nami",
       "identity_version": "v1.0-candidate",
-      "status": "not-created",
+      "status": "candidate-european-3view-pending-approval",
       "canonical_dir": "characters/nami/references/canonical",
       "reference_sheet": null,
       "sha256": null,
-      "casting_note": "Beautiful and cute European adult actress; 3-view face/body sheet pending"
+      "candidate_reference_sheet": "characters/nami/references/candidates/reference-sheet-v0.2-european-3view.webp",
+      "candidate_sha256": "7aa1e9ed3b5f5d968d3a01018812ffd8a52808508403b25a4549cc5df9a5a4a1"
     },
     {
       "id": "CQ-CHAR-USOPP",
       "slug": "usopp",
       "name": "Usopp",
       "identity_version": "v1.0-candidate",
-      "status": "not-created",
+      "status": "candidate-european-3view-pending-approval",
       "canonical_dir": "characters/usopp/references/canonical",
       "reference_sheet": null,
-      "sha256": null
+      "sha256": null,
+      "candidate_reference_sheet": "characters/usopp/references/candidates/reference-sheet-v0.2-european-3view.webp",
+      "candidate_sha256": "31ced734c5b128f03bdfd9d93483ca71fdb8251946c38843d660d18d6f479459"
     },
     {
       "id": "CQ-CHAR-CHOPPER",
       "slug": "chopper",
       "name": "Tony Tony Chopper",
       "identity_version": "v1.0-candidate",
-      "status": "not-created",
+      "status": "candidate-european-3view-pending-approval",
       "canonical_dir": "characters/chopper/references/canonical",
       "reference_sheet": null,
-      "sha256": null
+      "sha256": null,
+      "candidate_reference_sheet": "characters/chopper/references/candidates/reference-sheet-v0.2-european-3view.webp",
+      "candidate_sha256": "b1a61be62ffaaa59741d49a114aa191673e74c332d49e40d9e815dc8df892fb7"
     },
     {
       "id": "CQ-CHAR-FRANKY",
