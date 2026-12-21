@@ -42,27 +42,45 @@
       "id": "CQ-CHAR-ROBIN",
       "slug": "robin",
       "name": "Nico Robin",
-      "identity_version": "v1.0-candidate",
-      "status": "candidate-european-3view-pending-approval",
+      "identity_version": "0.4-candidate",
+      "status": "candidate-awaiting-owner-approval",
       "canonical_dir": "characters/robin/references/canonical",
       "reference_sheet": null,
       "sha256": null,
-      "candidate_reference_sheet": "characters/robin/references/candidates/reference-sheet-v0.3-european-3view.webp",
-      "candidate_sha256": "745e5685c3bbbf1ef1c2fe652323c6931760520d36a0c5fd33683a8d347c5f07",
-      "body_direction": "Voluptuous hourglass figure: large full breasts, narrow waist, wide hips, large round buttocks; tastefully clothed"
+      "candidate_reference_sheet": "characters/robin/references/candidates/reference-sheet-v0.4-gemini-3view.jpg",
+      "candidate_sha256": "0432237af53657ca3d95e5021d050f1557f4fbc7b8d9f134a9c13f44b5d123ea",
+      "body_direction": "Very voluptuous extreme-hourglass figure: very large full breasts, very narrow waist, very wide hips, very large round prominent buttocks; tastefully clothed",
+      "candidate_history": [
+        {
+          "version": "0.4",
+          "path": "characters/robin/references/candidates/reference-sheet-v0.4-gemini-3view.jpg",
+          "sha256": "0432237af53657ca3d95e5021d050f1557f4fbc7b8d9f134a9c13f44b5d123ea",
+          "source": "Google Gemini",
+          "notes": "Side/back curves substantially increased after owner feedback."
+        }
+      ]
     },
     {
       "id": "CQ-CHAR-NAMI",
       "slug": "nami",
       "name": "Nami",
-      "identity_version": "v1.0-candidate",
-      "status": "candidate-european-3view-pending-approval",
+      "identity_version": "0.4-candidate",
+      "status": "candidate-awaiting-owner-approval",
       "canonical_dir": "characters/nami/references/canonical",
       "reference_sheet": null,
       "sha256": null,
-      "candidate_reference_sheet": "characters/nami/references/candidates/reference-sheet-v0.3-european-3view.webp",
-      "candidate_sha256": "1c092f792ffdfc136c0ceaa633be29a4921291a0a08d34bda83e7b7ae6b9bc05",
-      "body_direction": "Voluptuous hourglass figure: large full breasts, narrow waist, wide hips, large round buttocks; tastefully clothed"
+      "candidate_reference_sheet": "characters/nami/references/candidates/reference-sheet-v0.4-gemini-3view.jpg",
+      "candidate_sha256": "77ff2121afd6d74010cf51a77e72ee1a9a10b9312adb20725ae21186a049588b",
+      "body_direction": "Very voluptuous extreme-hourglass figure: very large full breasts, very narrow waist, very wide hips, very large round prominent buttocks; tastefully clothed",
+      "candidate_history": [
+        {
+          "version": "0.4",
+          "path": "characters/nami/references/candidates/reference-sheet-v0.4-gemini-3view.jpg",
+          "sha256": "77ff2121afd6d74010cf51a77e72ee1a9a10b9312adb20725ae21186a049588b",
+          "source": "Google Gemini",
+          "notes": "Robin side/back curves substantially increased. Nami further enlargement was refused by Gemini and tattoo still duplicates in some panels."
+        }
+      ]
     },
     {
       "id": "CQ-CHAR-USOPP",
@@ -132,7 +150,7 @@
   "reference_standard": {
     "layout": "One photo, 2 rows x 3 columns: face/head front-side-back on top; full body front-side-back below",
     "casting": "European-looking adult actors for human characters",
-    "female_characters": "Beautiful, sexy, elegant, and captivating European adult actresses with voluptuous hourglass figures, large full breasts, narrow waists, wide hips, and large round buttocks, tastefully clothed",
+    "female_characters": "Beautiful, sexy, elegant, and captivating European adult actresses with very voluptuous extreme-hourglass figures, very large full breasts, very narrow waists, very wide hips, and very large round prominent buttocks, tastefully clothed; owner judged the first Gemini result still not large enough",
     "rule": "The same actor, face, hair, body proportions, and costume must appear in every panel and every video"
   }
 }

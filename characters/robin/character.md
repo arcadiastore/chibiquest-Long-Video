@@ -35,3 +35,5 @@ Beautiful, sexy, elegant, and captivating European adult actress. Reference must
 Owner direction updated 2026-12-21: female characters should be beautiful, sexy, elegant, and captivating, not cute. Current candidate: `references/candidates/reference-sheet-v0.3-european-3view.webp`. Pending owner approval.
 
 Owner body direction: voluptuous hourglass figure with large full breasts, narrow waist, wide hips, and large round buttocks, tastefully clothed.
+
+- Gemini candidate v0.4: `references/candidates/reference-sheet-v0.4-gemini-3view.jpg` (SHA-256 `0432237af53657ca3d95e5021d050f1557f4fbc7b8d9f134a9c13f44b5d123ea`), awaiting owner approval.
